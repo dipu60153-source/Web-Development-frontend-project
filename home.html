@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css"/>
+    <link rel="stylesheet" href="css/media.css"/>
+
+</head>
+<body>
+    <!-- <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg position-fixed">
+          <a class="navbar-brand" href="#">Navbar</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li>
+            </ul>
+        </div>
+      </nav>
+    </div> -->
+    <!--! Modal -->
+     <div class="modal fade" id="dowlodeModel" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"> 
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Download New</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          ...<form action="" class="bannerForm shadow-lg">
+            <h3>Book Your Free Class New</h3>
+            <p>2 days of free demo classes without paying in advance</p>
+            <div class="mb-3">
+                <label for="nameInput" class="text-label">Name</label>
+                <input type="text" class="form-control" id="nameInput" placeholder="Enter Your Name ">
+            </div>
+            <div class="mb-3">
+                <label for="emailInput"  class="text-label">Email</label>
+                <input type="email" class="form-control" id="emailInput" placeholder="Enter Your Email-id" >
+            </div>
+            <div class="mb-3" >
+                <label for="NumberInput"  class="text-label">Phone</label>
+                <div class="input-group flex-nowrap">
+                <span class="input-group-text" id="">+91</span>
+                <input type="text" class="form-control" id="NumberInput" placeholder="Phone Number" aria-label="Username" aria-describedby="addon-wrapping">
+              </div>
+            </div>
+            <div class="mb3">
+                <button class="btn btnhover">Register New</button>
+            </div>
+                </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div> 
+
+<!--! Book Demo model -->
+<div class="modal" id="book" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Demo Classes</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form action="" class="bannerForm shadow-lg">
+                <h3>Book Your Free Class New</h3>
+                <p>2 days of free demo classes without paying in advance</p>
+                <div class="mb-3">
+                    <label for="nameInput" class="text-label">Name</label>
+                    <input type="text" class="form-control" id="nameInput" placeholder="Enter Your Name ">
+                </div>
+                <div class="mb-3">
+                    <label for="emailInput"  class="text-label">Email</label>
+                    <input type="email" class="form-control" id="emailInput" placeholder="Enter Your Email-id" >
+                </div>
+                <div class="mb-3" >
+                    <label for="NumberInput"  class="text-label">Phone</label>
+                    <div class="input-group flex-nowrap">
+                    <span class="input-group-text" id="">+91</span>
+                    <input type="text" class="form-control" id="NumberInput" placeholder="Phone Number" aria-label="Username" aria-describedby="addon-wrapping">
+                  </div>
+                </div>
+                <div class="mb3">
+                    <button class="btn btnhover">Register New</button>
+                </div>
+                    </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <!-- <button type="button" class="btn btn-primary">Save changes</button> -->
+        </div>
+      </div>
+    </div>
+  </div> 
+<!--! main header  -->
+     <header class="container-fluid py-2 shadow-lg position-sticky sticky-top top-0"> 
+<div class="container">
+    <div class="row align-items-center ">
+        <figure class="col-lg-6 pt-2 col-12 text-lg-start text-center mb-0 pb-0">
+            <img src="images/ws-cube-white-logo.svg" alt="" height="50px">
+        </figure>
+        <div class="col-lg-6">
+           <div class="btn-outer d-flex gap-3 justify-content-end">
+             <button class="btn whatsappbtn"><i class="fa-brands fa-whatsapp"></i> Chat With Us </button>
+             <button class="btn  coll"> <i class="fa-solid fa-phone"></i> Call Us</button>
+            </div>
+        </div>
+    </div>
+</div>
+   </header>
+<!--! Banner Content  Section -->
+   <section class="container-fluid py-lg-5 py-sm-4 py-3">
+   <div class="container">
+    <div class="row justify-content-between gy-4 align-items-center">
+        <!-- ! Left side banner section -->
+        <div class="col-lg-6">
+            <div class="bannerContant">
+                <h1>Career Opportunities <br> in <span>Digital Marketing</span></h1>
+                <p>Digital marketing course so good, you only pay-after-placement</p>
+                <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                    <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                    <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                </ul>
+            </div>
+            <div class="bannerContantbtn d-flex gap-3">
+                <button data-bs-toggle="modal" data-bs-target="#book">Book 2 Day Demo</button>
+                <button data-bs-toggle="modal" data-bs-target="#dowlodeModel"><i class="fa-regular fa-circle-down"></i> Download Curriculum</button>
+            </div>
+        </div>
+        <!--! Right side banner section -->
+        <div class="col-lg-6">
+            <form action="" class="bannerForm shadow-lg">
+        <h3>Book Your Free Class New</h3>
+        <p>2 days of free demo classes without paying in advance</p>
+        <div class="mb-3">
+            <label for="nameInput" class="text-label">Name</label>
+            <input type="text" class="form-control" id="nameInput" placeholder="Enter Your Name ">
+        </div>
+
+        <div class="mb-3">
+            <label for="emailInput"  class="text-label">Email</label>
+            <input type="email" class="form-control" id="emailInput" placeholder="Enter Your Email-id" >
+        </div>
+
+        <div class="mb-3 ">
+            <label for="NumberInput"  class="text-label">Phone</label>
+            <div class="input-group">
+            <span class="input-group-text" id="basic-addon1">+91</span>
+               <input type="text" class="form-control" id="NumberInput" placeholder="Phone Number">
+          </div>
+        </div>
+        <div class="mb3">
+            <button class="btn btnhover">Register New</button>
+        </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!--! counter section  -->
+   <div class="container shadow-lg mt-5 counterSection">
+<div class="row p-4 row-cols-lg-5 row-cols-md-2 row-cols-1">
+<div class="col">
+    <h2>1000+</h2>
+    <p>Student Trained</p>
+</div>
+<div class="col">
+    <h2>4.5 LAP</h2>
+    <p>Student Trained</p>
+</div>
+<div class="col">
+    <h2>320+</h2>
+    <p>Recruiting Partner</p>
+</div>
+<div class="col">
+    <h2>10:00 am</h2>
+    <p>program Timing</p>
+</div>
+<div class="col">
+    <h2>11th May</h2>
+    <p>Next Batch Start</p>
+</div>
+</div>
+    </div>
+   
+   </section>
+   <!--! New section course highlight -->
+   <section class="container-fluid highlight-section py-lg-5 py-sm-4 py-3 shadow-lg">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12 highlight">
+                <h2>Digital Marketing Course Highlights</h2>
+                <p>Explore what this online digital marketing course is powered with.</p>
+            </div>
+        </div>
+        <div class="row g-lg-4 gy-4 justify-content-between align-items-center">
+            <div class="col-lg-4 col-md-2  col-sm-12 ">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-assignment-50.png" alt="" >
+                    <div>
+                        <h6>Assignments & Modules tests</h6>
+                        <p>Test you 206*Hug</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-sm-6 col-12">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-star-50.png" alt="">
+                    <div>
+                        <h6>Industry-recognized Certification </h6>
+                        <p>Stand auto to your professional</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 col-12">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-google-meet.svg" alt="" >
+                    <div>
+                        <h6>Live Classes & Recorded Lectures</h6>
+                        <p>Best of both worlds of learning</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 col-12">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-download-60.png" alt="" >
+                    <div>
+                        <h6>Download content </h6>
+                        <p>With life time access</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 col-12">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-industrial-warehouse-regular/icons8-industrial-warehouse-96.png" alt="" width="55px" height="55px">
+                    <div>
+                        <h6>6 Industry Level Projects</h6>
+                        <p>Get Practical Skill </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-sm-6 col-12">
+                <div class="p-3 d-flex align-items-start gap-3 shadow-lg careerOption highlightItem">
+                    <img src="images/icons8-sms-50.png" alt="" >
+                    <div>
+                        <h6>4 Live Doubt Clearing Session</h6>
+                        <p>Test you 206*Hug</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-4 freeclassbtn">
+            <button type="button" class="btn">Book Free Class</button>
+        </div>
+    </div>
+   </section>
+   <!-- !Career option section -->
+   <section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg">
+    <div class="container  pt-4">
+        <div class="row mb-4 gy-4 justify-content-between align-items-center ">
+            <div class="col-12 digital">
+                <h2>Top career option in <br> Digital Marketing</h2>
+                <p>Lerem impsum dolor sit amet consectetur. imperdiet tellus at orner pharetra</p>
+            </div>
+        </div>
+        <div class="row mb-4 ms-4 g-lg-3 gy-4 justify-content-between align-items-center">
+            <div class="col-lg-3 col-md-2 col-sm-1">
+                <div class="p-3 shadow-lg careerOption">
+                    <img src="images/icons8-instagram-check-mark-100.png" alt="">
+                    <div>
+                        <h5>Content Marketer</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-2 col-sm-1">
+                <div class="p-3 gap-3 shadow-lg careerOption">
+                    <img src="images/icons8-search-100.png" alt="">
+                    <div>
+                        <h5>SEO Specialist</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-2 col-sm-1 ">
+                <div class="p-3 gap-3 shadow-lg careerOption">
+                    <img src="images/icons8-group-96.png" alt="">
+                    <div>
+                        <h5>Social Media Manager</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-2 col-sm-1 ">
+                <div class="p-3 gap-3 shadow-lg careerOption">
+                    <img src="images/icons8-web-marketing-100 (1).png" alt="">
+                    <div>
+                        <h5>Marketing Analyst</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur. Imperdiet tellus ut ornare pharetra leo vestibulum at orci</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>      
+    <!--!Certified Section  -->
+    <section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg">
+        <div class="container">
+            <div class="row justify-content-between gy-4 align-items-center">
+                <!-- ! Left certified section -->
+                <div class="col-lg-6">
+                    <div class="CertifiedContant">
+                        <h2>Be in the spotlight by getting certified!</h2>
+                        <p>A detailed overview of the course, including key topics, objectives, and module sequence.</p>
+                        <ul class="m-0 p-0">
+                            <li class="mb-3 pt-3 ps-3 d-flex align-items-start shadow-lg careerOption"><img src="images/certificate-icons.svg" alt=""> 
+                               <div class="ps-3">
+                                <h5>Industry-Recognized Certificate</h5>
+                                <p>Earn a certificate valued by top companies.</p>
+                               </div>
+                            </li>
+                            <li class="mb-3 pt-3 ps-3 d-flex align-items-start shadow-lg careerOption"><img src="images/certificate-icons.svg" alt=""> 
+                                <div class="ps-3">
+                                 <h5>Stand Out in Job Market</h5>
+                                 <p>Fortify Your Profile to Increase Credibility</p>
+                                </div>
+                             </li>
+                             <li class="mb-3 pt-3 ps-3 d-flex align-items-start shadow-lg careerOption"><img src="images/job-market-icon.svg" alt=""> 
+                                <div class="ps-3">
+                                 <h5>Your Passport to Career Growth</h5>
+                                 <p>Access Well-Paying Data Analyst positions</p>
+                                </div>
+                             </li>
+                        </ul>
+                    </div>
+                    <div class="bannerContantBtn mt-4 ">
+                        <button type="button" class="btn px-4"">Book Free Class </button>
+                    </div>
+                </div>
+                <!--! Right side banner section -->
+                <div class="col-lg-6">
+                   <div class="certificate"><img src="images/certificatecourse.webp" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ! Tab section -->
+    <section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-8 text-center tabheading">
+                    <h2 class="fw-bold">Curriculum of <br> Our Digital Marketing</h2>
+                    <p>Lerem impsum dolor sit amet consectetur. imperdiet tellus at orner pharetra.</p>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-12 tabMySystem">
+                    <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                          <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#introduction" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Introduction</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                          <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#case" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Case Study</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                          <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#google" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Google AdSense</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#mastery" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">SEO Mastery</button>
+                          </li>
+                          <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#analytic" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Google Analytics</button>
+                          </li>
+                            
+                    </ul>
+
+
+                    <div class="tab-content" id="pills-tabContent">
+                        <div class="tab-pane fade show active" id="introduction" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                            <div class="row shadow-lg p-4 tabItem">
+                                <div class="col-12">
+                                    <h3>Introduction</h3>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> What is Digital Marketing ? </li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Requirement of Digital Marketing </li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Digital Marketing for working Professionals</li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Job Opportunities in Digital marketing </li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Scope of Digital marketing </li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> latest Trending in Digital marketing  </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="tab-pane fade show" id="case" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                            <div class="row shadow-lg p-4 tabItem">
+                                <div class="col-12">
+                                    <h3>Case Study</h3>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+
+                         <div class="tab-pane fade show" id="google" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                            <div class="row shadow-lg p-4 tabItem">
+                                <div class="col-12">
+                                    <h3>Google AdSense</h3>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                            </div>
+                         </div>
+
+                         <div class="tab-pane fade show " id="mastery" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                            <div class="row shadow-lg p-4 tabItem">
+                                <div class="col-12">
+                                    <h3>SEO Mastery</h3>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade show " id="analytic" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                            <div class="row shadow-lg p-4 tabItem">
+                                <div class="col-12">
+                                    <h3>Google Analytics</h3>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="m-0 p-0">
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Specialization: performance Marketing</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> Min Salary of 4.5 LAP</li>
+                                        <li class="mb-3"><i class="fa-regular fa-circle-check"></i> 50 seats only</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+    </div>
+    <div class="mt-4 freeclassbtn">
+        <button type="button" class="btn">Download Curriculum</button>
+    </div>
+</section>
+<!--! This is Another Section for why learn Digital marketing   -->
+<section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 learn">
+                <h2>Why Learn Digital Marketing </h2>
+                <p>Learning digital marketing can be incredibly valuable for several reasons:</p>
+            </div>
+        </div>
+        <div class="row  row-cols-1 row-cols-lg-3 g-2 g-lg-3">
+            <div class="col">
+                <div class="p-3 shadow-lg whylearn">
+                    <img src="images/icons8-permanent-job-100.png" alt="">
+                    <h5>High Demand and Job Opportunities</h5>
+                    <p>As more businesses move online, the demand for digital marketing profesnals continues to grow.</p>
+                </div>
+            </div>
+            <div class="col ">
+                <div class="p-3 shadow-lg whylearn">
+                    <img src="images/icons8-cost-100.png" alt="">
+                    <h5>Cost-Effective </h5>
+                    <p>Digital marketing often offers a more affordable alternative to traditional marketing.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="p-3 shadow-lg whylearn">
+                    <img src="images/icons8-test-results-100.png" alt="">
+                    <h5>Measurable Results</h5>
+                    <p>Digital marketing allows you to track and analyze data in real-time</p>
+                </div>
+            </div>
+            <div class="col ">
+                <div class="p-3  shadow-lg whylearn">
+                   
+                    <img src="images/learn4.png" alt="">
+                    <h5>Targeted Advertising</h5>
+                    <p>Digital marketing allows for precise audience targeting, enabling brands to reach the right people with the right message</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="p-4 shadow-lg whylearn">
+                    <img src="images/learn5.png" alt="">
+                    <h5>Global Reach</h5>
+                    <p>As more businesses move online, the demand for digital marketing professionals continues to grow.</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="p-3 shadow-lg whylearn">
+                    <img src="images/learn7.png" alt="">
+                    <h5>Building Brand Awareness</h5>
+                    <p>Digital marketing helps businesses build brand recognition and loyalty through consistent online presence.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- !Student Are Saying  -->
+<section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="p-3 student1">
+                    <h2>What Our Students Are Saying !</h2>
+                    <p>Students are discussing the importance and benefits of digital marketing, highlighting its practical applications and career opportunities</p>
+                </div>
+            </div>
+        </div>
+        <div class="row row-cols-1 row-cols-lg-2 g-2 g-lg-3">
+            <div class="col">
+                <div class="p-3 shadow-lg student">
+                    <div class="d-flex align-content-center mb-3">
+                    <img src="images/myphoto1.jpg" width="100px" height="100px" alt="">
+                    <div class="ms-3">
+                        <h6>Dipu Kumar Gupta</h6>
+                        <p>February 20, 2022</p>
+                    </div>
+                    </div>
+                    <p>Engage and excel with our diverse collection of free learning resources, from quizzes to e-books and interactive challenges- designed to lift your career at zero cost!</p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="p-3 shadow-lg student">
+                    <div class="d-flex align-content-center mb-3">
+                        <img src="images/myphoto2.jpg" alt="" height="100px" width="100px">
+                        <div class="ms-3">
+                            <h5>Dipu kumar</h5>
+                            <p>February 25 20025</p>
+                        </div>
+                    </div>
+                    <p>Engage and excel with our diverse collection of free learning resources, from quizzes to e-books and interactive challenges- designed to lift your career at zero cost!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ! Start your course -->
+<section class="container-fluid py-lg-5 py-sm-4 py-3 shadow-lg ">
+    <div class="container ">
+        <div class="row shadow-lg p-4 m-4 justify-content-center startCourse">
+            <div class="col-12 text-center ">
+                <h2>Are You Ready To Start Your Course </h2>
+                <p>Engage and excel with our diverse collection of free learning resources, from quizzes to e-books and interactive <br> challenges- designed to lift your career at zero cost!</p>
+            </div>
+            <div class="bannerContantBtn mt-4 ">
+                <button type="button" class="btn px-4"">Book Free Class </button>
+            </div>
+        </div>
+    </div>
+</section>
+<!--! -->
+<section class="container-fluid py-5 shadow-lg">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-8">
+                <div class="text-center">
+                    <h2>FAQs About Online Digital Marketing Course</h2>
+                    <p>Here’s everything you may ask.</p>
+
+                    <div class="accordion" id="accordionExmple">
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq2">
+                                    <h5 class="c1">What is digital marketing course?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq2" class="accordion-collapse collapse show">
+                                <div class="accordion-body c2">
+                                   <p> A digital marketing course is skill-based training that helps you learn several in-demand skills like SEO, SMM, Google Ads, PPC, YouTube Marketing, Email Marketing, Content Marketing, and much more. When you do this course from the best digital marketing institute in India, like WsCube Tech, it helps you kickstart a thriving career and find high-paying jobs.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq3">
+                                    <h5 class="c1">Are the classes live or recorded?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body c2">
+                                   <p> All the classes in this course are covered live on Zoom. You and your fellow learners join our mentor live for the class and interact for effective learning.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq4" >
+                                   <h5 class="c1"> What if I miss a live class?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body c2">
+                                   <p> If you are unable to join a live class for any reason, we will provide you with the recording of that class. You can watch that class according to your time and ask your doubts in the next classes. We also conduct revision classes where you can clear your doubts and concepts.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq5" >
+                                    <h5 class="c1">What if my queries or doubts are not solved during a live class?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq5" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                                <div class="accordion-body c2">
+                                    <p>Although it doesn’t happen because our mentors answer all your queries and clear your doubts, but if still, you feel unsatisfied, you can contact our support team.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq6">
+                                   <h5 class="c1"> Will I receive a digital marketing course certificate on completion of training?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body c2">
+                                  <p> Yes. Once the complete course is covered, we provide you with a professional digital marketing certificate that helps you explore great career opportunities.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 accord shadow-lg">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fcq">
+                                    <h5 class="c1">Can I attend a demo class before enrolling?</h5>
+                                </button>
+                              </h2>
+                              <div id="fcq" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body c2">
+                                   <p> Yes. We offer two days of demo classes so that you can check the quality of our digital marketing course online. When you are satisfied, then you can enroll yourself and jumpstart your learning.</p>
+                                </div>
+                              </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ! -->
+ <section class="container-fluid shadow-lg py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="text-center pt-4">Top Companies Hiring Digital Marketing in India</h2>
+            </div>
+        </div>
+        <div class="row d-flex align-items-center justify-content-center">
+            <div class="col-lg-2 col-md-6 d-flex align-items-center justify-content-center hiar">
+                <div class="py-4 hi">
+                    <img src="images/Infosys_logo.svg" alt="">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 d-flex align-items-center justify-content-center hiar">
+                <div class="py-4 hi">
+                    <img src="images/rdc-redbus-logo.webp" alt="">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 d-flex align-items-center justify-content-center hiar">
+                <div class="py-4 hi">
+                    <img src="images/instamojo_logo.png.webp" alt="">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 d-flex align-items-center justify-content-center hiar">
+                <div class="py-4 hi">
+                    <img src="images/tcs-logo-1.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ! -->
+ <section class="container-fluid bg-dark-subtle py-4 shadow-lg">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center paira">
+                <img src="images/ws-cube-white-logo.svg" alt="">
+                <p class="pt-3">Our Mission is clear. We are building to train over 10 Crores of Career Aspirants living in under-resourced demographics of Bharat. We are tirelessly working to empower Career Seekers with Professional & Practical Tech/Non-tech Skills to help them compete globally for their dream career opportunities. Ab har career aspirant seekhega top professional skills! Kahi bhi, kabhi bhi! WsCube Tech ke sath, Aapke sapno ki udaan ab hogi aasan!</p>
+            </div>
+        </div>
+    </div>
+ </section>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+</html>

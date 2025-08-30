@@ -1,0 +1,334 @@
+*{
+    font-family: "Roboto", serif;
+}
+.container-fluid{
+    background-color: #7bc9fd;
+}
+.whatsappbtn{
+    border: 1px solid #27ae60;
+    padding: 10px 18px;
+    color: white;
+    font-size: 16px;
+    background:rgb(176, 244, 185);
+}
+.whatsappbtn i{
+    color: #27ae60;
+}
+.whatsappbtn:hover{
+    border: 1px solid #27ae60;
+    color: whitesmoke;
+}
+
+.coll{
+    background:rgb(176, 244, 185);
+    color: white;
+    padding: 10px 18px;
+    border: 1px solid rgb(176, 244, 185);
+}
+.coll:hover{
+    border: 1px solid rgb(176, 244, 185);
+    color: whitesmoke;
+}
+.bannerContant h1{
+font-size: 52px;
+font-weight: 700;
+}
+.bannerContant p{
+    font-size: 22px;
+    color: whitesmoke;
+}
+.bannerContant h1 span{
+    color:rgb(176, 244, 185);
+}
+.bannerContant ul{
+    list-style: none;
+    color: whitesmoke;
+}
+.bannerContant ul li i{
+    color:rgb(176, 244, 185);
+}
+.bannerContant ul li{
+    font-size: 22px;
+}
+.bannerContantbtn button:first-child{
+    color: white;
+   background:rgb(176, 244, 185); ;
+
+}
+.bannerContantbtn button{
+    width: 50%;
+    padding: 10px 0px;
+    border-radius: 7px !important;
+    -webkit-border-radius: 7px !important;
+    -moz-border-radius: 7px !important;
+    -ms-border-radius: 7px !important;
+    -o-border-radius: 7px !important;
+}
+/* .bannerContantbtn button:hover{
+    border: rgb(176, 244, 185);
+} */
+.bannerForm{
+    padding: 50px;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+.bannerForm h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerForm button{
+    width: 100%;
+    padding: 10px 0px;
+    color: white;
+    border: none;
+    background:rgb(176, 244, 185);
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.bannerForm p{
+    font-size: 16px;
+    color: whitesmoke;
+}
+.btnhover:hover{
+    border: 2px solid rgb(176, 244, 185);
+    color: whitesmoke;
+}
+.counterSection h2{
+    font-size: 30px;
+    font-weight: 700;
+    color:rgb(176, 244, 185);
+    text-align: center;
+}
+.counterSection{
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+.counterSection p{
+    color: whitesmoke;
+    text-align: center;
+}
+.highlight-section h2{
+    color: #0a2143;
+    font-size: 40px;
+    font-weight: 700;
+}
+.highlight-section p{
+   font-size: 20px;
+   color: whitesmoke;
+}
+.highlightItem h6{
+    font-size: 15px;
+    font-weight: 700;
+}
+.highlightItem p{
+    font-size: 14px;
+    color: whitesmoke;
+}
+.freeclassbtn{
+    text-align: center;
+}
+.freeclassbtn button{
+    color:whitesmoke; 
+    background: rgb(176, 244, 185); 
+    border: 1px solid rgb(176, 244, 185);
+}
+.freeclassbtn button:hover{
+    border: 1px solid rgb(176, 244, 185);
+    color: whitesmoke;
+}
+
+.digital h2{
+text-align: center !important;
+font-size: 40px;
+font-weight: 700;
+color: #0a2143;
+}
+.digital p{
+    text-align: center;
+    font-size: 22px;
+    color: whitesmoke;
+}
+.careerOption{
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.careerOption h5{
+    font-weight: 700;
+    font-size: 22px;
+}
+.careerOption p{
+    color: whitesmoke;
+    font-size:18px ;
+}
+.certified{
+    display: inline;
+}
+
+.bannerContantBtn button:first-child{
+    color: white;
+   background:rgb(176, 244, 185); 
+}
+.bannerContantBtn button{
+    padding: 10px 0px;
+    border-radius: 7px !important;
+    -webkit-border-radius: 7px !important;
+    -moz-border-radius: 7px !important;
+    -ms-border-radius: 7px !important;
+    -o-border-radius: 7px !important;
+}
+.bannerContantBtn{
+    text-align: center;
+}
+.CertifiedContant h2{
+    font-weight: 700;
+    font-size:40px ;
+    color: #0a2143;
+}
+.CertifiedContant p{
+font-size: 20px;
+color: whitesmoke;
+}
+.certificate{
+    text-align: center;
+}
+.certificate img{
+    width: 500px;
+    height: 600px;
+}
+.tabItem ul{
+    list-style:none;
+}
+.tabItem ul li{
+    color: whitesmoke;
+}
+.tabItem{
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.tabheading h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #0a2143;
+}
+.tabheading p{
+    font-size:20px;
+    color: whitesmoke;
+}
+.tabMySystem .nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+    background:rgb(176, 244, 185);
+    color: whitesmoke;
+    border-bottom: #0a2143;
+}
+.whylearn{
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.whylearn p{
+    color: whitesmoke;
+    font-size: 14px;
+}
+.whylearn h5{
+    font-size: 20px;
+    font-weight: 700;
+}
+.learn h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #0a2143;
+}
+.learn p{
+    font-size: 20px;
+    color: whitesmoke;
+}
+.student1 h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #0a2143;
+}
+.student1 p{
+    color: whitesmoke;
+    font-size: 20px;
+}
+.student p{
+    color: whitesmoke;
+    font-size: 20px;
+}
+.student{
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.student img{
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    -ms-border-radius: 7px;
+    -o-border-radius: 7px;
+}
+.startCourse{
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.startCourse h2{
+    font-size: 40px;
+    font-weight: 700;
+    color: #0a2143;
+}
+.startCourse p{
+    color: whitesmoke;
+    font-size: 20px;
+}
+/* .accordion{
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.header{
+    overflow: hidden;
+    position: relative;
+    z-index: 1000;
+} */
+ .accord h5{
+font-weight: 700;
+font-size: 20px;
+ }
+ 
+ .accord{
+    background-color:#7bc9fd; ;
+    
+ }
+ .accord p{
+    color: whitesmoke;
+    font-size: 20px;
+ }
+ .hi img{
+    height: 70px;
+    width: 70px;
+ }
+ .paira p{
+    color: whitesmoke;
+    font-size: 20px;
+ }

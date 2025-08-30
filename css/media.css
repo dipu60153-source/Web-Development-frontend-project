@@ -1,0 +1,125 @@
+@media only screen and (min-width:200px) and (max-width:575px){
+    .btn-outer{
+        position: fixed;
+        bottom: 5px;
+        justify-content: center !important;
+       background-color:white;
+       padding: 6px 0px;
+       width: 100%;
+    }
+    .whatsappbtn .btn-outer{
+        padding: 7px 15px;
+        font-size: 14px;
+        width: 100%;
+    }
+    .bannerContant h1{
+        font-size: 27px;
+        font-weight: 700;
+        text-align: center;
+        line-height: 35px;
+        }
+        .bannerContant br {
+            display: none;
+        }
+        .bannerContant p,.bannerContant ul li{
+            font-size: 16px;
+        }
+        .bannerContantbtn {
+            flex-direction: column;
+        }
+        .bannerContantbtn button{
+            width: 100%;
+        }
+        .bannerForm{
+            padding: 20px;
+        }
+        .counterSection h2{
+            font-size: 25px;
+        }
+        .highlight-section h2{
+            font-size: 25px;
+        }
+        .highlight-section p{
+            font-size: 14px;
+        }
+        .careerOption h5{
+            font-size: 17px;
+        }
+        .careerOption p{
+            color: whitesmoke;
+            font-size:15px ;
+        }
+        .digital h2{
+            font-size: 30px;
+            color: #0a2143;
+        }
+       .digital p{
+                text-align: center;
+                font-size: 15px;
+                color: whitesmoke;
+        }
+        .CertifiedContant h2{
+            font-size:25px ;
+        }
+        .CertifiedContant p{
+        font-size: 15px;
+        color: whitesmoke;
+        }
+        .certificate img{
+            width: 350px;
+            height: 400px;
+        }
+        .tabheading h2{
+            font-size: 25px;
+        }
+        .tabheading p{
+            font-size:15px;
+        }
+        .certificate{
+            text-align: center;
+        }
+        .certificate img{
+            width: 270px;
+        }
+        .learn h2{
+            font-size: 25px;
+            font-weight: 700;
+            color: #0a2143;
+        }
+        .learn p{
+            font-size: 15px;
+            color: whitesmoke;
+        }
+        .student1 h2{
+            font-size: 25px;
+            font-weight: 700;
+            color: #0a2143;
+        }
+        .student1 p{
+            color: whitesmoke;
+            font-size: 15px;
+        }
+        .startCourse h2{
+            font-size: 25px;
+            font-weight: 700;
+            color: #0a2143;
+        }
+        .startCourse p{
+            color: whitesmoke;
+            font-size: 15px;
+        }
+        .c1{
+            font-size: 20px;
+            font-weight: 700;
+            color: #0a2143;
+        }
+        .c2 p{
+            font-size: 15px;
+        }
+            
+}
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1170px;
+    }
+}
